@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>黄勇飞 · 个人主页 | 衡阳师范学院 计算机科学与技术学院</title>
+<meta name="description" content="黄勇飞，工学博士，衡阳师范学院计算机科学与技术学院硕士生导师，IEEE Member、CCF 会员。研究方向：人工智能安全、具身智能。">
+<style>
+  :root{--bg:#fff;--text:#404447;--heading:#1b1d1f;--muted:#6a7177;--link:#1f5f9e;--border:#e8eaec}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:76px}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:15.5px;line-height:1.8;-webkit-font-smoothing:antialiased}
+  a{color:var(--link);text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:2px}
+
+  .masthead{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);border-bottom:1px solid var(--border);-webkit-backdrop-filter:saturate(160%) blur(8px);backdrop-filter:saturate(160%) blur(8px)}
+  .masthead__inner{max-width:1080px;margin:0 auto;padding:0 28px;height:56px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .site-title{font-size:16px;font-weight:600;color:var(--heading);text-decoration:none;letter-spacing:.01em}
+  .site-title:hover{text-decoration:none;color:var(--link)}
+  .nav{display:flex;gap:24px}
+  .nav a{color:var(--text);font-size:14px;letter-spacing:.03em}
+  .nav a:hover{color:var(--link);text-decoration:none}
+
+  .layout{max-width:1080px;margin:0 auto;padding:48px 28px 80px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:60px}
+  .sidebar{position:sticky;top:92px;align-self:start}
+  .avatar{display:block;width:156px;height:156px;border-radius:50%;object-fit:cover;object-position:50% 18%;background:#dbe6f2;margin-bottom:18px}
+  .author__name{margin:0 0 4px;font-size:1.1rem;font-weight:600;color:var(--heading);line-height:1.4}
+  .author__bio{margin:0 0 16px;color:var(--muted);font-size:.85rem;line-height:1.6}
+  .author__urls{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;font-size:.86rem}
+  .author__urls li{display:flex;align-items:center;gap:9px;line-height:1.4}
+  .author__urls a{color:var(--text)}
+  .author__urls a:hover{color:var(--link)}
+  .icon{width:15px;height:15px;flex:none;color:#7c858c}
+
+  .page{min-width:0}
+  .page h1{margin:0 0 22px;font-size:1.8rem;font-weight:600;letter-spacing:-.01em;color:var(--heading);line-height:1.3}
+  .page h2{margin:46px 0 14px;font-size:1.22rem;font-weight:600;color:var(--heading);line-height:1.4}
+  .page p{margin:0 0 1.15em}
+  .page strong{color:var(--heading);font-weight:600}
+  .page em{font-style:italic}
+
+  .directions{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px}
+  .directions li{padding-left:14px;position:relative;line-height:1.65}
+  .directions li::before{content:"";position:absolute;left:0;top:.68em;width:5px;height:5px;border-radius:50%;background:#9fb0be}
+
+  .pubs{margin:0;padding-left:1.55em}
+  .pubs li{margin-bottom:14px;padding-left:2px}
+  .pubs li::marker{color:#9aa3aa;font-variant-numeric:tabular-nums}
+  .note{color:var(--muted);font-size:.86rem;margin-top:12px}
+
+  .plain{list-style:disc;margin:0;padding-left:1.35em}
+  .plain li{margin-bottom:8px;padding-left:2px}
+  .plain li::marker{color:#b3b9be}
+
+  .site-footer{border-top:1px solid var(--border);color:var(--muted);font-size:.82rem}
+  .site-footer__inner{max-width:1080px;margin:0 auto;padding:22px 28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  @media (max-width:820px){
+    .layout{grid-template-columns:1fr;gap:34px;padding:32px 22px 56px}
+    .sidebar{position:static;display:flex;flex-direction:column;align-items:flex-start}
+    .avatar{width:112px;height:112px;margin-bottom:14px}
+    .masthead__inner{height:auto;padding:12px 22px;flex-wrap:wrap;row-gap:2px}
+    .nav{gap:16px;flex-wrap:wrap}
+    .nav a{font-size:13.5px}
+    .page h1{font-size:1.55rem}
+    .directions{grid-template-columns:1fr}
+    .site-footer__inner{padding:18px 22px}
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead__inner">
+    <a class="site-title" href="#top">黄勇飞</a>
+    <nav class="nav" aria-label="页面导航">
+      <a href="#about">简介</a>
+      <a href="#research">研究方向</a>
+      <a href="#publications">论文</a>
+      <a href="#projects">项目</a>
+      <a href="#join">招生</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<div class="layout" id="top">
+
+  <aside class="sidebar">
+    <img class="avatar" src="images/avatar.png" alt="黄勇飞 的照片">
+    <h3 class="author__name">黄勇飞</h3>
+    <p class="author__bio">衡阳师范学院 · 计算机科学与技术学院<br>工学博士 · 硕士生导师<br>IEEE Member · CCF 会员</p>
+    <ul class="author__urls">
+      <li>
+        <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></svg>
+        湖南衡阳，中国
+      </li>
+      <li>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <a href="mailto:yongfeihuang@hynu.edu.cn">Email</a>
+      </li>
+      <li>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+        <a href="https://jkxy.hynu.edu.cn/info/1009/12775.htm">学院个人主页</a>
+      </li>
+      <li>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9.4V15M9 7.2h.01M12.3 9.4H15a2.8 2.8 0 0 1 0 5.6h-2.7V9.4Z"/></svg>
+        <a href="https://orcid.org/0000-0002-6721-2871">ORCID</a>
+      </li>
+    </ul>
+  </aside>
+
+  <main class="page">
+    <h1>个人简介</h1>
+
+    <section id="about">
+      <p><strong>黄勇飞</strong>，男，工学博士，硕士生导师，IEEE Member、CCF 会员。现任职于<a href="https://jkxy.hynu.edu.cn/">衡阳师范学院计算机科学与技术学院</a>，在网络空间安全、电子信息（计算机技术方向）等硕士点指导硕士研究生。曾就职于深圳中青宝、凯立德等知名科技企业担任软件工程师，具备丰富的“产学研”融合经验与一线工程研发背景。</p>
+      <p>目前主要致力于<a href="#research">人工智能安全、隐私计算</a>等前沿领域的研究。近年来，在 <em>IEEE Internet of Things Journal</em>、<em>IEEE Transactions on Services Computing</em>（CCF A）等顶级期刊发表多篇高水平学术论文；主持及参与国家自然科学基金、科技部重点研发计划等多项国家级与省部级科研项目，代表性成果见下方<a href="#publications">论文列表</a>与<a href="#projects">科研项目</a>。</p>
+      <p>欢迎对人工智能安全、隐私计算与网络空间安全感兴趣的同学<a href="#join">报考</a>，也欢迎同行交流与合作。</p>
+    </section>
+
+    <h2 id="research">研究方向</h2>
+    <ul class="directions">
+      <li><strong>人工智能安全</strong>　面向人工智能系统与数据的安全防护机制</li>
+      <li><strong>具身智能</strong>　具身智能体的感知、决策与交互，及其安全可信保障</li>
+    </ul>
+
+    <h2 id="publications">代表性论文</h2>
+    <ol class="pubs">
+      <li><strong>Y. Huang</strong>, G. Xu*, Q. Wang, X. Song, X. Wang. Efficient and Privacy-Preserving Authentication for Federated Learning in Industrial Internet of Things Data Sharing Application. <em>IEEE Internet of Things Journal</em>, 2025, 12(9): 11652–11663. <a href="https://doi.org/10.1109/JIOT.2024.3516515">DOI</a></li>
+      <li><strong>Y. Huang</strong>, G. Xu*, X. Song, Y. Xu. An Efficient RLWE-Based Privacy-Preserving Authentication Scheme Based on Edge Computing in Industrial Internet of Things. <em>IEEE Transactions on Services Computing</em>, 2024, 17(5): 2012–2026. <strong>(CCF A)</strong> <a href="https://doi.org/10.1109/TSC.2024.3433534">DOI</a></li>
+      <li><strong>Y. Huang</strong>, G. Xu*, X. Song, Y. Liu, Q. Wang. A quantum-secure certificateless aggregate signature protocol for vehicular ad hoc networks. <em>Vehicular Communications</em>, 2024, 47: 1–13. <a href="https://doi.org/10.1016/j.vehcom.2024.100775">DOI</a></li>
+      <li><strong>Y. Huang</strong>, G. Xu*, X. Song. An improved efficient identity-based quantum signature scheme. <em>Quantum Information Processing</em>, 2023, 22(36): 1–11. <a href="https://doi.org/10.1007/s11128-022-03786-1">DOI</a></li>
+    </ol>
+    <p class="note">* 通讯作者。完整论文列表见 <a href="https://orcid.org/0000-0002-6721-2871">ORCID</a>。</p>
+
+    <h2 id="projects">主持与参与科研项目</h2>
+    <ul class="plain">
+      <li>主持，湖南省教育厅科学研究重点项目（工业互联网联邦学习中的隐私—安全协同保障机制研究）</li>
+      <li>主持，衡阳师范学院科研启动项目</li>
+      <li>主持，企事业单位委托研究项目</li>
+      <li>参与，国家自然科学基金面上项目</li>
+      <li>参与，科技部重点研发计划项目</li>
+      <li>参与，广东省自然科学基金面上项目</li>
+    </ul>
+
+    <h2 id="contact">联系方式</h2>
+    <p>邮箱：<a href="mailto:yongfeihuang@hynu.edu.cn">yongfeihuang@hynu.edu.cn</a><br>
+    地址：湖南省衡阳市 · <a href="https://jkxy.hynu.edu.cn/">衡阳师范学院计算机科学与技术学院</a><br>
+    学院主页：<a href="https://jkxy.hynu.edu.cn/info/1009/12775.htm">jkxy.hynu.edu.cn/info/1009/12775.htm</a></p>
+  </main>
+
+</div>
+
+</body>
+</html>
